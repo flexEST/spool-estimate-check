@@ -1,0 +1,9 @@
+# Workshop desk-label holders and plant tags; integer grams.
+# spool id material color gross_low gross_high tare_low tare_high
+spool open_black PLA black 254 258 147 156
+spool backup_black PLA black 219 223 148 155
+spool green_roll PETG green 249 253 157 163
+# job id material color sliced purge reserve
+job label_holders PLA black 83 8 9
+job desk_clips PLA black 48 5 7
+job leaf_markers PETG green 64 8 10
